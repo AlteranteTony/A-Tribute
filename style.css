@@ -36,6 +36,7 @@ color: rgb(107, 100, 3);
     display: flex;
     align-items: center;
     gap: 35px;
+    padding-top: 25px;
 }
 
 .image-contain{
@@ -47,4 +48,5 @@ color: rgb(107, 100, 3);
     width: 310px;
     height: 500px;
     object-fit: contain;
-}
+} 
+
