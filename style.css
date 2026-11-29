@@ -17,6 +17,7 @@ body{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    color: aliceblue;
 }
 
 #links-credit{
@@ -29,4 +30,21 @@ font-weight: bold;
 font-size: 26px;
 color: rgb(107, 100, 3);
 
+}
+
+.superhero{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.image-contain{
+    width: 310px;
+    height: 500px;
+}
+
+.image-contain img{
+    width: 310px;
+    height: 500px;
+    object-fit: contain;
 }
