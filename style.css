@@ -1,1 +1,32 @@
+#top{
+display: flex;
+flex-direction:row;
 
+gap: 10px;
+padding: 4px 7px;
+font-size: 30px;
+height: 60px;
+margin-top: 1px;
+font-weight: bold;
+color: antiquewhite;
+
+}
+
+body{
+    background-image:url(/home/novexiabb/Projects/theAvengers/wall.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#links-credit{
+display: flex;
+flex-direction: row;
+gap: 42px;
+background-color:#d9c0f1 ;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-weight: bold;
+font-size: 26px;
+color: rgb(107, 100, 3);
+
+}
