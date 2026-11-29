@@ -49,4 +49,11 @@ color: rgb(107, 100, 3);
     height: 500px;
     object-fit: contain;
 } 
+a{
+    text-decoration: none;
+}
 
+a:hover{
+    color: rgb(108, 248, 132);
+    text-decoration: wavy;
+}
