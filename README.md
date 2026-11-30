@@ -15,3 +15,6 @@ it's live now at : https://atribuite.vercel.app/
 
   # imp info
   i accidently made commits under "you Name " . it was my first time so i wasn't that aware.
+
+# Disclaimer
+this is a fan made project and has nothing to do with original move/franchise/marvel etc
