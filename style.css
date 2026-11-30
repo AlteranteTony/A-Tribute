@@ -40,13 +40,13 @@ color: rgb(107, 100, 3);
 }
 
 .image-contain{
-    width: 310px;
-    height: 500px;
+    width: 340px;
+    height: 530px;
 }
 
 .image-contain img{
-    width: 310px;
-    height: 500px;
+    width: 340px;
+    height: 530px;
     object-fit: contain;
 } 
 a{
@@ -56,4 +56,4 @@ a{
 a:hover{
     color: rgb(108, 248, 132);
     text-decoration: wavy;
-}
+}    
